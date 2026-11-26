@@ -1,0 +1,5 @@
+{
+  "name": "agentics-foundation",
+  "owner": { "name": "bencium" },
+  "plugins": [{ "name": "agentics-foundation", "source": "./" }]
+}

@@ -1,0 +1,4 @@
+.agent-logs/
+.claude-flow/
+.DS_Store
+*.log
