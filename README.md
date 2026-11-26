@@ -27,6 +27,12 @@ claude plugin install agentics-foundation --marketplace bencium/agentics-foundat
 
 In the desktop app: click **+** next to the prompt box, then **Plugins**, **Add marketplace**, enter `bencium/agentics-foundation-mod`, then **Add plugin**.
 
+If the install can't reach GitHub (for example, you have no SSH key set up for GitHub), use the full web address instead:
+
+```bash
+claude plugin install agentics-foundation --marketplace https://github.com/bencium/agentics-foundation-mod.git
+```
+
 ## Using it
 
 - **Sound** plays only after you press the speaker button in the session's title bar. You can turn the background sound off and keep the finish ping.
